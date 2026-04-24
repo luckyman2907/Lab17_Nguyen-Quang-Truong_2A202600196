@@ -22,28 +22,16 @@
 ## Test Results Table
 
 | # | Scenario | Category | No-memory result | With-memory result | Pass? |
-|---|----------|----------|------------------|---------------------|-------|
-| 1 | Profile recall: User name after 6 turns | profile_recall | Xin lỗi, tôi không biết tên bạn. | Xin chào Linh!
-
-Đúng rồi, dựa trên thông tin cá nh... | ✓ |
-| 2 | Conflict update: Allergy correction | conflict_update | Tôi không có thông tin về dị ứng của bạn. | Bạn dị ứng với đậu nành,Linh.Thông tin này có tron... | ✓ |
-| 3 | Episodic recall: Previous debug lesson | episodic_recall | Tôi không nhớ các cuộc trò chuyện trước đó. | Chào Linh,
-
-Lần trước bạn gặp vấn đề với kết nối D... | ✓ |
-| 4 | Semantic retrieval: FAQ chunk | semantic_retrieval | LangGraph là một framework, nhưng tôi cần tra cứu ... | Xin chào Linh,
-
-LangGraph là một framework dành ch... | ✓ |
+|:---|:---|:---|:---|:---|:---:|
+| 1 | Profile recall: User name after 6 turns | profile_recall | Xin lỗi, tôi không biết tên bạn. | Xin chào Linh!<br><br>Đúng rồi, dựa trên thông tin cá nh... | ✓ |
+| 2 | Conflict update: Allergy correction | conflict_update | Tôi không có thông tin về dị ứng của bạn. | Bạn dị ứng với đậu nành, Linh. Thông tin này có tron... | ✓ |
+| 3 | Episodic recall: Previous debug lesson | episodic_recall | Tôi không nhớ các cuộc trò chuyện trước đó. | Chào Linh,<br><br>Lần trước bạn gặp vấn đề với kết nối D... | ✓ |
+| 4 | Semantic retrieval: FAQ chunk | semantic_retrieval | LangGraph là một framework, nhưng tôi cần tra cứu ... | Xin chào Linh,<br><br>LangGraph là một framework dành ch... | ✓ |
 | 5 | Token budget: Trim when memory exceeds limit | token_budget | Xin lỗi, tôi không biết tên bạn. | Tên bạn là Minh. | ✓ |
-| 6 | Profile recall: Multiple user facts | profile_recall | Tôi đã nhận được câu hỏi của bạn: 'Bạn biết gì về ... | Xin chào An!
-
-Theo hồ sơ của tôi, bạn có những thô... | ✓ |
-| 7 | Episodic recall: Completed task | episodic_recall | Tôi đã nhận được câu hỏi của bạn: 'Tôi đã làm gì v... | Chào An,
-
-Bạn có thể đã thắc mắc về Lab 17. Tuy nh... | ✓ |
+| 6 | Profile recall: Multiple user facts | profile_recall | Tôi đã nhận được câu hỏi của bạn: 'Bạn biết gì về ... | Xin chào An!<br><br>Theo hồ sơ của tôi, bạn có những thô... | ✓ |
+| 7 | Episodic recall: Completed task | episodic_recall | Tôi đã nhận được câu hỏi của bạn: 'Tôi đã làm gì v... | Chào An,<br><br>Bạn có thể đã thắc mắc về Lab 17. Tuy nh... | ✓ |
 | 8 | Semantic retrieval: Technical documentation | semantic_retrieval | Tôi đã nhận được câu hỏi của bạn: 'Redis dùng để l... | Xin chào An! Về câu hỏi của bạn, Redis là một loại... | ✗ |
-| 9 | Conflict update: Preference change | conflict_update | Tôi không biết bạn thích gì. | Xin chào An,
-
-Theo hồ sơ của bạn, bạn có sở thích ... | ✓ |
+| 9 | Conflict update: Preference change | conflict_update | Tôi không biết bạn thích gì. | Xin chào An,<br><br>Theo hồ sơ của bạn, bạn có sở thích ... | ✓ |
 | 10 | Cross-memory integration: Profile + Episodic + Semantic | integration | Tôi có thể giúp bạn về Docker, nhưng tôi không có ... | Tất nhiên, Hùng! Rất vui được hỗ trợ bạn về Docker... | ✓ |
 
 ---
