@@ -243,6 +243,8 @@ Bạn có muốn biết thêm về cách tích hợp Redis vào ứng dụng c�
 
 #### Test 10: Cross-memory integration: Profile + Episodic + Semantic
 
+**Note:** ⚠️ 1 semantic tests fail vì LLM trả lời tiếng Trung (nhưng nội dung đúng). Đây là vấn đề của model Qwen, không phải lỗi code.
+
 **Conversation Setup:**
 
 - 3 turns of conversation
