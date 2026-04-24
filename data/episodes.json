@@ -1,0 +1,288 @@
+[
+  {
+    "id": 1,
+    "timestamp": "2026-04-24T12:05:31.250589",
+    "event_type": "problem_encountered",
+    "description": "Tôi gặp lỗi Docker không connect được",
+    "outcome": null,
+    "context": {
+      "source": "user_message"
+    }
+  },
+  {
+    "id": 2,
+    "timestamp": "2026-04-24T12:05:31.253853",
+    "event_type": "task_completed",
+    "description": "Fixed Docker connection issue",
+    "outcome": "Used service name instead of localhost",
+    "context": {
+      "source": "manual"
+    }
+  },
+  {
+    "id": 3,
+    "timestamp": "2026-04-24T12:05:31.257170",
+    "event_type": "problem_encountered",
+    "description": "Lần trước tôi gặp lỗi gì?",
+    "outcome": null,
+    "context": {
+      "source": "user_message"
+    }
+  },
+  {
+    "id": 4,
+    "timestamp": "2026-04-24T12:05:31.304128",
+    "event_type": "learning",
+    "description": "Học cách sử dụng LangGraph",
+    "outcome": "Hiểu được state management",
+    "context": {}
+  },
+  {
+    "id": 5,
+    "timestamp": "2026-04-24T12:05:31.305126",
+    "event_type": "error_fixed",
+    "description": "Fix Docker connection issue",
+    "outcome": "Used service name",
+    "context": {}
+  },
+  {
+    "id": 6,
+    "timestamp": "2026-04-24T12:05:31.339684",
+    "event_type": "event_0",
+    "description": "This is a long description for episode 0 with lots of text",
+    "outcome": "Outcome 0",
+    "context": {}
+  },
+  {
+    "id": 7,
+    "timestamp": "2026-04-24T12:05:31.341149",
+    "event_type": "event_1",
+    "description": "This is a long description for episode 1 with lots of text",
+    "outcome": "Outcome 1",
+    "context": {}
+  },
+  {
+    "id": 8,
+    "timestamp": "2026-04-24T12:05:31.342168",
+    "event_type": "event_2",
+    "description": "This is a long description for episode 2 with lots of text",
+    "outcome": "Outcome 2",
+    "context": {}
+  },
+  {
+    "id": 9,
+    "timestamp": "2026-04-24T12:05:31.343148",
+    "event_type": "event_3",
+    "description": "This is a long description for episode 3 with lots of text",
+    "outcome": "Outcome 3",
+    "context": {}
+  },
+  {
+    "id": 10,
+    "timestamp": "2026-04-24T12:05:31.344144",
+    "event_type": "event_4",
+    "description": "This is a long description for episode 4 with lots of text",
+    "outcome": "Outcome 4",
+    "context": {}
+  },
+  {
+    "id": 11,
+    "timestamp": "2026-04-24T12:05:31.344144",
+    "event_type": "event_5",
+    "description": "This is a long description for episode 5 with lots of text",
+    "outcome": "Outcome 5",
+    "context": {}
+  },
+  {
+    "id": 12,
+    "timestamp": "2026-04-24T12:05:31.345438",
+    "event_type": "event_6",
+    "description": "This is a long description for episode 6 with lots of text",
+    "outcome": "Outcome 6",
+    "context": {}
+  },
+  {
+    "id": 13,
+    "timestamp": "2026-04-24T12:05:31.346439",
+    "event_type": "event_7",
+    "description": "This is a long description for episode 7 with lots of text",
+    "outcome": "Outcome 7",
+    "context": {}
+  },
+  {
+    "id": 14,
+    "timestamp": "2026-04-24T12:05:31.346439",
+    "event_type": "event_8",
+    "description": "This is a long description for episode 8 with lots of text",
+    "outcome": "Outcome 8",
+    "context": {}
+  },
+  {
+    "id": 15,
+    "timestamp": "2026-04-24T12:05:31.347710",
+    "event_type": "event_9",
+    "description": "This is a long description for episode 9 with lots of text",
+    "outcome": "Outcome 9",
+    "context": {}
+  },
+  {
+    "id": 16,
+    "timestamp": "2026-04-24T12:05:31.404249",
+    "event_type": "problem_encountered",
+    "description": "Tôi gặp lỗi container không connect được",
+    "outcome": null,
+    "context": {
+      "source": "user_message"
+    }
+  },
+  {
+    "id": 17,
+    "timestamp": "2026-04-24T12:09:36.362398",
+    "event_type": "problem_encountered",
+    "description": "Tôi gặp lỗi Docker không connect được",
+    "outcome": null,
+    "context": {
+      "source": "user_message"
+    }
+  },
+  {
+    "id": 18,
+    "timestamp": "2026-04-24T12:09:36.371396",
+    "event_type": "problem_encountered",
+    "description": "Lần trước tôi fix lỗi Docker như thế nào?",
+    "outcome": null,
+    "context": {
+      "source": "user_message"
+    }
+  },
+  {
+    "id": 19,
+    "timestamp": "2026-04-24T12:09:36.624911",
+    "event_type": "problem_encountered",
+    "description": "Tôi gặp vấn đề với multi-container",
+    "outcome": null,
+    "context": {
+      "source": "user_message"
+    }
+  },
+  {
+    "id": 20,
+    "timestamp": "2026-04-24T12:30:38.564777",
+    "event_type": "problem_encountered",
+    "description": "Tôi gặp lỗi Docker không connect được",
+    "outcome": null,
+    "context": {
+      "source": "user_message"
+    }
+  },
+  {
+    "id": 21,
+    "timestamp": "2026-04-24T12:30:38.576600",
+    "event_type": "problem_encountered",
+    "description": "Lần trước tôi fix lỗi Docker như thế nào?",
+    "outcome": null,
+    "context": {
+      "source": "user_message"
+    }
+  },
+  {
+    "id": 22,
+    "timestamp": "2026-04-24T12:30:38.890870",
+    "event_type": "problem_encountered",
+    "description": "Tôi gặp vấn đề với multi-container",
+    "outcome": null,
+    "context": {
+      "source": "user_message"
+    }
+  },
+  {
+    "id": 23,
+    "timestamp": "2026-04-24T12:34:44.695650",
+    "event_type": "problem_encountered",
+    "description": "Tôi gặp lỗi Docker không connect được",
+    "outcome": null,
+    "context": {
+      "source": "user_message"
+    }
+  },
+  {
+    "id": 24,
+    "timestamp": "2026-04-24T12:34:44.705421",
+    "event_type": "problem_encountered",
+    "description": "Lần trước tôi fix lỗi Docker như thế nào?",
+    "outcome": null,
+    "context": {
+      "source": "user_message"
+    }
+  },
+  {
+    "id": 25,
+    "timestamp": "2026-04-24T12:34:45.014939",
+    "event_type": "problem_encountered",
+    "description": "Tôi gặp vấn đề với multi-container",
+    "outcome": null,
+    "context": {
+      "source": "user_message"
+    }
+  },
+  {
+    "id": 26,
+    "timestamp": "2026-04-24T12:41:30.671394",
+    "event_type": "problem_encountered",
+    "description": "Tôi gặp lỗi Docker không connect được",
+    "outcome": null,
+    "context": {
+      "source": "user_message"
+    }
+  },
+  {
+    "id": 27,
+    "timestamp": "2026-04-24T12:41:38.224196",
+    "event_type": "problem_encountered",
+    "description": "Lần trước tôi fix lỗi Docker như thế nào?",
+    "outcome": null,
+    "context": {
+      "source": "user_message"
+    }
+  },
+  {
+    "id": 28,
+    "timestamp": "2026-04-24T12:44:48.323929",
+    "event_type": "problem_encountered",
+    "description": "Tôi gặp vấn đề với multi-container",
+    "outcome": null,
+    "context": {
+      "source": "user_message"
+    }
+  },
+  {
+    "id": 29,
+    "timestamp": "2026-04-24T12:51:31.848264",
+    "event_type": "problem_encountered",
+    "description": "Tôi gặp lỗi Docker không connect được",
+    "outcome": null,
+    "context": {
+      "source": "user_message"
+    }
+  },
+  {
+    "id": 30,
+    "timestamp": "2026-04-24T12:51:48.128786",
+    "event_type": "problem_encountered",
+    "description": "Lần trước tôi fix lỗi Docker như thế nào?",
+    "outcome": null,
+    "context": {
+      "source": "user_message"
+    }
+  },
+  {
+    "id": 31,
+    "timestamp": "2026-04-24T12:55:07.213411",
+    "event_type": "problem_encountered",
+    "description": "Tôi gặp vấn đề với multi-container",
+    "outcome": null,
+    "context": {
+      "source": "user_message"
+    }
+  }
+]

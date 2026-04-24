@@ -1,0 +1,47 @@
+{
+  "name": {
+    "value": "Hùng",
+    "updated_at": "2026-04-24T12:54:56.347333",
+    "metadata": {}
+  },
+  "preference": {
+    "value": "javascript hơn",
+    "updated_at": "2026-04-24T12:54:44.681971",
+    "metadata": {}
+  },
+  "allergy": {
+    "value": "đậu nành",
+    "updated_at": "2026-04-24T12:51:15.635319",
+    "metadata": {}
+  },
+  "language": {
+    "value": "Python",
+    "updated_at": "2026-04-24T12:05:31.338684",
+    "metadata": {}
+  },
+  "city": {
+    "value": "Hà Nội",
+    "updated_at": "2026-04-24T12:05:31.337421",
+    "metadata": {}
+  },
+  "age": {
+    "value": "25",
+    "updated_at": "2026-04-24T12:05:31.336151",
+    "metadata": {}
+  },
+  "hobby": {
+    "value": "coding",
+    "updated_at": "2026-04-24T12:05:31.339684",
+    "metadata": {}
+  },
+  "job": {
+    "value": "developer",
+    "updated_at": "2026-04-24T12:05:31.339684",
+    "metadata": {}
+  },
+  "location": {
+    "value": "đà nẵng",
+    "updated_at": "2026-04-24T12:53:29.288862",
+    "metadata": {}
+  }
+}

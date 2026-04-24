@@ -1,0 +1,8 @@
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langgraph>=0.0.20
+chromadb>=0.4.22
+redis>=5.0.0
+python-dotenv>=1.0.0
+tiktoken>=0.5.2
+requests>=2.31.0
